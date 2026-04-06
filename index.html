@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GabiPortafolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <header class="navbar">
+    <div class="logo">PocketFolio</div>
+    
+    <nav class="nav-container">
+        <input type="checkbox" id="menu-toggle"> <label for="menu-toggle" class="hamburger">
+            <span>Menú</span>
+        </label>
+
+        <ul class="nav-menu">
+             <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#graficos-row">Trabajos Gráficos</a></li>
+            <li><a href="#industriales">Trabajos Industriales</a></li>
+            <li><a href="#habilidades">Sobre mí</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <section class="hero-carousel" id="inicio">
+        <div class="carousel-container">
+            <img src="img\grupo.png" alt="Trabajo 1">
+            <img src="img\Mueble.png" alt="Trabajo 2" class="active">
+            <img src="img\altar.png" alt="Trabajo 3">
+            <img src="img\cartel.png" alt="Trabajo 4">
+            <img src="img\gorra.png" alt="Trabajo 5">
+        </div>   
+    </section>
+
+    <main class="content-grid">
+        <article class="card graphics">
+            <h2><a href="#graficos-row">Trabajos Gráficos</a></h2>
+            <div class="grafic">
+                <img src="img\frase.png" alt="imagen grafica">
+            </div>
+        </article>
+        
+        <article class="card industrial">
+            <h2> <a href="#industriales">Trabajos Industriales</a></h2>
+             <div class="indus">
+                <img src="img\autocadrosa.png" alt="imagen industrial">
+            </div>
+        </article>
+
+        <aside class="card about-me">
+            <h2><a href="#habilidades">Sobre mí</a></h2>
+            <div class="profile-pic">
+                <img src="img\Fotito.png" alt="Foto de perfil">
+            </div>
+        </aside>
+    </main>
+
+    <section class="portfolio-container">
+    
+
+<!--Contenedores para trabajos gráficos-->
+    <div class="category-row">
+        <h2 class="category-title">Trabajos Gráficos</h2>
+        <div class="work-row" id="graficos-row">
+            <article class="mini-card card-grafico">
+                <div class="img-box"><img src="img\Chumky.png" alt=""></div>
+                <div class="info-box">
+                    <h3>Chumky</h3>
+                    <p>Personaje propio, diseñado para animación corta.</p>
+                    <span class="tag">Gráfico</span>
+                </div>
+            </article>
+            
+             <article class="mini-card card-grafico">
+                <div class="img-box"><img src="img\Propuestas.png" alt=""></div>
+                <div class="info-box">
+                    <h3>Identidad Archivia</h3>
+                    <p>Propuestas para logo del proyecto Archivia</p>
+                    <span class="tag">Gráfico</span>
+                </div>
+            </article>
+
+             <article class="mini-card card-grafico">
+                <div class="img-box"><img src="img\cartel.png" alt=""></div>
+                <div class="info-box">
+                    <h3>Linea del tiempo</h3>
+                    <p>Linea del tiempo realizada para explicar la hiostoria del diseño</p>
+                    <span class="tag">Gráfico</span>
+                </div>
+            </article>
+
+             <article class="mini-card card-grafico">
+                <div class="img-box"><img src="img\Insectópolis.png" alt=""></div>
+                <div class="info-box">
+                    <h3>Insectopolis</h3>
+                    <p>Propuesta visual para un proyecto de divulgación sobre insectos</p>
+                    <span class="tag">Gráfico</span>
+                </div>
+            </article>
+
+             <article class="mini-card card-grafico">
+                <div class="img-box"><img src="img\Playera.png" alt=""></div>
+                <div class="info-box">
+                    <h3>Playera</h3>
+                    <p>Playera sublimada, con diseño propio, inspirado en alebrijes</p>
+                    <span class="tag">Gráfico</span>
+                </div>
+            </article>
+            </div>
+    </div>
+
+<!--Contenedores para trabajos industriales-->
+
+    <div class="category-row">
+        <h2 class="category-title">Trabajos Industriales</h2>
+        <div class="work-row" id="industriales">
+    
+        <article class="mini-card card-grafico">
+            <div class="img-box"><img src="img\roboto.png" alt=""></div>
+            <div class="info-box">
+                <h3>Robot Pediátrico</h3>
+                <p>Robot impreso en 3D</p>
+                <span class="tag">Industrial</span>
+            </div>
+        </article>
+
+        <article class="mini-card card-grafico">
+            <div class="img-box"><img src="img\gorra.png" alt=""></div>
+            <div class="info-box">
+                <h3>Sublimación en gorra</h3>
+                <p>Sublimación con diseño original</p>
+                <span class="tag">Industrial</span>
+            </div>
+        </article>
+
+        <article class="mini-card card-grafico">
+            <div class="img-box"><img src="img\altar.png" alt=""></div>
+            <div class="info-box">
+                <h3>Altar Día de Muertos</h3>
+                <p>Altar hecho con MDF de 3mm a corte láser</p>
+                <span class="tag">Industrial</span>
+            </div>
+        </article>
+
+        <article class="mini-card card-grafico">
+            <div class="img-box"><img src="img\Mueble.png" alt=""></div>
+            <div class="info-box">
+                <h3>Mueble</h3>
+                <p>Realizado con MDF de 6mm y cortado en router cnc</p>
+                <span class="tag">Industrial</span>
+            </div>
+        </article>
+
+        <article class="mini-card card-grafico">
+            <div class="img-box"><img src="img\floreros.png" alt=""></div>
+            <div class="info-box">
+                <h3>Floreros</h3>
+                <p>Serie de floreros realizados con barbotina</p>
+                <span class="tag">Industrial</span>
+            </div>
+        </article>
+
+    </div>
+    </div>
+
+</section>
+
+
+<!--Contenedores para describir habilidades-->
+<section id="habilidades" class="skills-section">
+    <h2 class="category-title">Mis Habilidades</h2>
+    
+    <div class="about-flex">
+        <div class="profile-card">
+            <p>¡Hola! Soy Gabriela González, diseñadora integral apasionada por la intersección entre lo gráfico y lo industrial.</p>
+        </div>
+
+    <div class="skills-container">
+        <div class="skill-group">
+            <h3>Diseño Gráfico</h3>
+            <div class="skill-list">
+                <span class="skill-tag">Identidad Gráfica</span>
+                <span class="skill-tag">Affinity</span>
+                <span class="skill-tag">Adobe Animate</span>
+                <span class="skill-tag">Branding</span>
+            </div>
+        </div>
+
+        <div class="skill-group">
+            <h3>Diseño Industrial</h3>
+            <div class="skill-list">
+                <span class="skill-tag">AutoCAD</span>
+                <span class="skill-tag">Blender</span>
+                <span class="skill-tag">Router CNC</span>
+                <span class="skill-tag">Máquina corte láser</span>
+            </div>
+        </div>
+
+</section>
+
+<footer id="contacto" class="main-footer">
+    <div class="footer-left">
+        <p class="footer-title">PocketFolio</p>
+        <p style="font-size: 12px; opacity: 0.8;">© 2026 Gabriela González</p>
+    </div>
+
+    <div class="social-links">
+        <a href="https://www.instagram.com/azzzael.gg?igsh=czV4MDlvcGQwdGxk&utm_source=qr" target="_blank" class="social-btn instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <span>Instagram</span>
+    
+        <a href="mailto:gaby.dianalau@gmail.com" class="social-btn envelope">
+            <i class="fas fa-envelope"></i>
+        </a>
+        <span>Correo</span>
+    </div>
+</footer>
+
+<div id="scroll-star" class="floating-star">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 .587l3.668 7.568 8.332 1.151-6.064 5.828 1.48 8.279-7.416-3.967-7.417 3.967 1.481-8.279-6.064-5.828 8.332-1.151z"/>
+    </svg>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
